@@ -11,22 +11,7 @@ This module teaches you the fundamentals of loops in C++ through practical patte
 
 ## Files in This Module
 
-### 1. CONCEPTS_01_Loops.c++
-**Theory Document** - Read this first!
-- Comprehensive loop theory
-- Different loop types explained
-- Common mistakes to avoid
-- Complexity analysis
-
-**How to Use:**
-```bash
-g++ -Wall -Wextra -g3 CONCEPTS_01_Loops.c++ -o CONCEPTS_01_Loops.exe
-./CONCEPTS_01_Loops.exe
-```
-
----
-
-### 2. 01_Triangle_Increasing_Right_Angle.c++
+### 1. 01_Triangle_Increasing_Right_Angle.c++
 **Basic Right-Angled Triangle**
 
 Problem: Print increasing triangle pattern
@@ -49,7 +34,7 @@ Problem: Print increasing triangle pattern
 
 ---
 
-### 3. 02_Triangle_Decreasing.c++
+### 2. 02_Triangle_Decreasing.c++
 **Decreasing Triangle Pattern**
 
 Problem: Print decreasing triangle pattern
@@ -72,7 +57,7 @@ Problem: Print decreasing triangle pattern
 
 ---
 
-### 4. 03_Pyramid_Increasing.c++
+### 3. 03_Pyramid_Increasing.c++
 **Pyramid with Increasing Pattern**
 
 Problem: Print centered/pyramid triangle
@@ -95,7 +80,7 @@ Problem: Print centered/pyramid triangle
 
 ---
 
-### 5. 04_Pyramid_Decreasing.c++
+### 4. 04_Pyramid_Decreasing.c++
 **Inverted Pyramid Pattern**
 
 Problem: Print inverted pyramid
@@ -121,11 +106,11 @@ Problem: Print inverted pyramid
 ## 🚀 How to Learn
 
 ### For Complete Beginners:
-1. Open `CONCEPTS_01_Loops.c++` first
-2. Read the theory section carefully
-3. Run the file to see examples
-4. Then start with `01_Triangle_Increasing_Right_Angle.c++`
-5. Follow files in order (01 → 02 → 03 → 04)
+1. First read this README carefully
+2. Understand loop concepts and patterns
+3. Start with `01_Triangle_Increasing_Right_Angle.c++`
+4. Follow files in order (01 → 02 → 03 → 04)
+5. Each file has detailed comments explaining the logic
 
 ### Practice Steps:
 1. Read the file completely (including comments)
@@ -162,11 +147,13 @@ READY FOR: Conditionals & Logic
 
 ## 💡 Tips for Success
 
-1. **Don't Skip Theory**: CONCEPTS file has everything you need
+1. **Read Code Comments**: Each file has detailed explanations
 2. **Trace Your Code**: Write out what happens in each iteration
 3. **Modify Values**: Change n=5 to n=3, n=8, etc.
-4. **Add Comments**: Comment your own understanding
+4. **Add Your Comments**: Comment your own understanding
 5. **Practice Variations**: Try different symbols (*, #, @, numbers)
+6. **Compile & Run**: Test each program before moving to next
+7. **Understand Nesting**: Focus on how loops work together
 
 ---
 
