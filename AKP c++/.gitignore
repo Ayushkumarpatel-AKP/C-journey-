@@ -1,0 +1,34 @@
+# Compiled files
+*.exe
+*.o
+*.obj
+*.out
+
+# IDE and editor files
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+$RECYCLE.BIN/
+System Volume Information/
+
+# Output folders
+output/
+bin/
+build/
+dist/
+
+# Backup files
+*.bak
+*.backup
+*.tmp
+
+# Logs
+*.log
+DumpStack.log*
